@@ -5,7 +5,7 @@ config cli template
     edit Lo-BGP
         set vdom root
         set type loopback
-        set ip $(ip_hub1_bgp_lo) 255.255.255.255
+        set ip $(ip_hub2_bgp_lo) 255.255.255.255
         set allowaccess ping
     next
     edit Lo-HC
